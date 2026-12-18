@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.shogunlabs.ghostjack",
+      "sha256_cert_fingerprints": [
+        "22:AB:4E:04:AF:84:EA:C3:13:5F:0D:BB:D2:FC:30:65:90:E3:7C:24:D9:04:F4:AF:A8:FE:12:01:26:67:4E:C5"
+      ]
+    }
+  }
+]
